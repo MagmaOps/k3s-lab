@@ -21,6 +21,8 @@ grafana:
 
   podSecurityContext:
     fsGroup: 472
+
+  securityContext:
     appArmorProfile:
       type: Localhost
       localhostProfile: k3s-ingress-nginx
