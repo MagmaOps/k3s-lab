@@ -63,6 +63,10 @@ spec:
     spec:
       containers:
         - name: postgres
+          securityContext:
+            appArmorProfile:
+              type: Localhost
+              localhostProfile: k3s-ingress-nginx
           resources:
             requests:
               cpu: 250m

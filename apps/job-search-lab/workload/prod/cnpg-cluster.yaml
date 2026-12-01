@@ -16,6 +16,11 @@ spec:
   storage:
     size: 1Gi
 
+  securityContext:
+    appArmorProfile:
+      type: Localhost
+      localhostProfile: k3s-ingress-nginx
+
   affinity:
     nodeAffinity:
       requiredDuringSchedulingIgnoredDuringExecution:
