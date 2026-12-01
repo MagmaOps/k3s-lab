@@ -21,6 +21,6 @@ spec:
   syncPolicy:
     automated:
       prune: true
-      selfHeal: false # just to fix argo
+      selfHeal: true
     syncOptions:
       - CreateNamespace=false
