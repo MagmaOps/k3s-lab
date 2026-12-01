@@ -19,6 +19,10 @@ spec:
           enabled: true
         speaker:
           enabled: true
+          securityContext:
+            appArmorProfile:
+              type: Localhost
+              localhostProfile: k3s-ingress-nginx
 
   destination:
     server: https://kubernetes.default.svc
